@@ -1,0 +1,1 @@
+As we know that Alexa is a type of speech intelligence technology, and the goal of the Alexa is to let the life of people become intelligent. With Alexa, we can use it to set ours alarm, choose the music, control of our home security system and others.
